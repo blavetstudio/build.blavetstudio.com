@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "title": "Blavet Build · Tu web cambia cuando tú lo dices, por WhatsApp",
+    "description": "Diseñamos tu web y después la actualizas escribiendo por WhatsApp: horarios, precios, fotos, carta, equipo. Ves una vista previa y nada se publica sin tu ok."
+  },
+  "contact": {
+    "whatsapp": "34600000000",
+    "whatsappText": "Hola, quiero información sobre Blavet Build",
+    "email": "hola@blavetstudio.com"
+  },
+  "hero": {
+    "title": "Tu web cambia cuando tú lo dices.",
+    "lead": "Diseñamos y publicamos tu web. A partir de ahí, si cambia un horario, un precio o una foto, nos escribes como a un compañero y la web se actualiza en minutos. Sin paneles, sin contraseñas y sin esperar a nadie.",
+    "cta": "Escríbenos por WhatsApp",
+    "secondary": "Ver cómo funciona",
+    "titleEnd": "Por WhatsApp."
+  },
+  "demo": {
+    "business": "Clínica Dental Russafa",
+    "tagline": "Odontología general y ortodoncia",
+    "hours": [
+      {
+        "day": "Lunes a viernes",
+        "time": "9:00 – 20:00"
+      },
+      {
+        "day": "Sábado",
+        "time": "10:00 – 14:00",
+        "old": "9:00 – 13:00",
+        "changed": true
+      }
+    ],
+    "messages": {
+      "ask": "Este sábado abrimos de 10 a 14 en vez de 9 a 13, ¿lo cambias?",
+      "preview": "Hecho. Aquí tienes cómo queda antes de publicarlo:",
+      "previewLink": "Ver vista previa",
+      "ok": "Perfecto, publícalo",
+      "done": "Publicado. Ya está en tu web."
+    },
+    "replay": "Ver otra vez"
+  },
+  "steps": {
+    "title": "Cómo funciona",
+    "items": [
+      {
+        "title": "Hacemos tu web",
+        "text": "Nos encargamos del diseño, los textos y la puesta en marcha. Rápida, bien hecha y con tu marca."
+      },
+      {
+        "title": "Escribes lo que quieres cambiar",
+        "text": "Desde el WhatsApp que ya usas. Con tus palabras, como se lo dirías a alguien del equipo. Puedes mandar fotos."
+      },
+      {
+        "title": "Recibes una vista previa",
+        "text": "En un par de minutos te llega un enlace con la web ya cambiada, para que la revises desde el móvil."
+      },
+      {
+        "title": "Respondes «ok» y se publica",
+        "text": "Nada sale a la web sin tu visto bueno. Si después te arrepientes, escribe «deshaz lo último»."
+      }
+    ]
+  },
+  "examples": {
+    "title": "Lo que puedes pedir",
+    "lead": "Todo lo que cambia en el día a día de un negocio:",
+    "items": [
+      "Sube el menú del día a 14,50 €",
+      "Del 10 al 25 de agosto cerramos, pon un aviso arriba",
+      "Añade a Laura al equipo, es la nueva fisio. Te paso su foto",
+      "Quita el tratamiento de blanqueamiento, ya no lo hacemos",
+      "Cambia la foto de la portada por esta",
+      "Deshaz lo último"
+    ],
+    "limitsTitle": "Lo que nos pides a nosotros",
+    "limits": "Rediseños, secciones nuevas con funciones especiales, tienda online o sistemas de reservas. Escríbenos por el mismo canal y te lo presupuestamos."
+  },
+  "benefits": {
+    "title": "Por qué funciona así",
+    "items": [
+      {
+        "title": "Nada se publica sin tu ok",
+        "text": "Siempre ves el cambio antes de que llegue a tus clientes."
+      },
+      {
+        "title": "Todo queda guardado",
+        "text": "Cada cambio se registra. Podemos volver a cualquier versión anterior."
+      },
+      {
+        "title": "Sin mantenimiento",
+        "text": "Tu web no tiene plugins ni actualizaciones pendientes. Menos cosas que se rompen y menos puertas para un ataque."
+      },
+      {
+        "title": "Rápida en cualquier móvil",
+        "text": "Páginas ligeras servidas desde una red mundial. A Google y a tus clientes les gusta."
+      },
+      {
+        "title": "Solo escriben quienes tú digas",
+        "text": "Los cambios solo se aceptan desde los números de teléfono que autorices."
+      },
+      {
+        "title": "Tu web sigue siendo tuya",
+        "text": "Si un día dejas la cuota, tu web sigue publicada tal cual. Solo se desactivan los cambios por WhatsApp."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Precio",
+    "lead": "Dos partes claras: la web y el servicio de cambios.",
+    "plans": [
+      {
+        "name": "Tu web",
+        "price": "Desde 900 €",
+        "period": "pago único",
+        "items": [
+          "Diseño con tu marca",
+          "Hasta 5 secciones",
+          "Textos revisados y SEO básico",
+          "Dominio y certificado de seguridad configurados"
+        ]
+      },
+      {
+        "name": "Cambios por WhatsApp",
+        "price": "35 €",
+        "period": "al mes, sin permanencia",
+        "items": [
+          "Cambios de contenido ilimitados",
+          "Vista previa antes de publicar",
+          "Historial y vuelta atrás",
+          "Alojamiento incluido"
+        ]
+      }
+    ],
+    "note": "Precios sin IVA."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué pasa si dejo de pagar la cuota?",
+        "a": "Tu web sigue publicada exactamente como está. Lo único que se desactiva es la posibilidad de pedir cambios por WhatsApp. Puedes volver a activarla cuando quieras."
+      },
+      {
+        "q": "¿Y si el cambio no queda como yo quería?",
+        "a": "Antes de publicar recibes una vista previa. Si no te convence, dilo con tus palabras («el aviso más pequeño», «la foto de antes era mejor») y se corrige. Y si ya está publicado, «deshaz lo último» lo deja como estaba."
+      },
+      {
+        "q": "¿Tengo que instalar algo o aprender a usar un panel?",
+        "a": "No. Usas tu WhatsApp de siempre. No hay contraseñas ni panel de administración."
+      },
+      {
+        "q": "¿Puedo cambiar el diseño de la web?",
+        "a": "Puedes cambiar todo el contenido: textos, fotos, precios, horarios, avisos, personas del equipo o servicios. El diseño se mantiene para que la web no pierda calidad. Si quieres un cambio de diseño o una sección nueva, nos lo pides y te lo presupuestamos."
+      },
+      {
+        "q": "¿Quién hay detrás?",
+        "a": "Blavet Studio, un estudio de branding y desarrollo web en Valencia. El sistema de cambios funciona con inteligencia artificial y, si algo no sale bien, nos encargamos nosotros."
+      },
+      {
+        "q": "¿El dominio es mío?",
+        "a": "Sí. El dominio y el contenido son tuyos. Si ya tienes dominio, lo usamos."
+      }
+    ]
+  },
+  "closing": {
+    "title": "¿Lo vemos con tu web?",
+    "text": "Cuéntanos a qué se dedica tu negocio y te enseñamos cómo quedaría.",
+    "cta": "Escríbenos por WhatsApp",
+    "emailLabel": "o escribe a"
+  },
+  "footer": {
+    "by": "Un servicio de Blavet Studio",
+    "studioUrl": "https://blavetstudio.com"
+  }
+}

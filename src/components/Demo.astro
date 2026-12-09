@@ -1,0 +1,80 @@
+---
+import site from '../data/site.json';
+const { demo } = site;
+---
+<figure class="demo" data-demo aria-label="Ejemplo: una clínica cambia su horario del sábado escribiendo por WhatsApp">
+  <div class="browser">
+    <div class="browser-bar" aria-hidden="true">
+      <span class="browser-url">clinicadentalrussafa.es</span>
+      <span class="status">
+        <span class="status-preview">Vista previa</span>
+        <span class="status-live">Publicada</span>
+      </span>
+    </div>
+    <div class="mini">
+      <p class="mini-name">{demo.business}</p>
+      <p class="mini-tag">{demo.tagline}</p>
+      <div class="mini-hours">
+        <h3>Horario</h3>
+        <dl>
+          {demo.hours.map((h) => (
+            <div>
+              <dt>{h.day}</dt>
+              <dd>
+                {h.old && <span class="old" aria-hidden="true">{h.old}</span>}
+                <span class:list={['new', { 'is-changed': h.changed }]}>{h.time}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat" role="log" aria-label="Conversación de ejemplo">
+    <div class="chat-head">
+      <span class="chat-avatar" aria-hidden="true">b</span>
+      Blavet Build
+    </div>
+    <p class="msg msg--out m1">{demo.messages.ask}</p>
+    <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="msg msg--in m2">
+      {demo.messages.preview}<br />
+      <span class="msg-link">{demo.messages.previewLink}</span>
+    </p>
+    <p class="msg msg--out m3">{demo.messages.ok}</p>
+    <p class="msg msg--in m4">{demo.messages.done}</p>
+  </div>
+
+  <button class="replay" type="button" hidden>{demo.replay}</button>
+</figure>
+
+<script>
+  const demo = document.querySelector<HTMLElement>('[data-demo]');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (demo && !reduce.matches) {
+    const replay = demo.querySelector<HTMLButtonElement>('.replay');
+    const play = () => {
+      demo.classList.remove('is-playing');
+      void demo.offsetWidth; // reinicia las animaciones CSS
+      demo.classList.add('is-playing');
+    };
+    // Arranca cuando la demo entra en pantalla (en móvil queda bajo el titular)
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          demo.classList.remove('is-paused');
+          io.disconnect();
+        }
+      },
+      { threshold: 0.4 }
+    );
+    // Se prepara en pausa (mensajes ocultos) hasta que se vea
+    demo.classList.add('is-playing', 'is-paused');
+    io.observe(demo);
+    if (replay) {
+      replay.hidden = false;
+      replay.addEventListener('click', play);
+    }
+  }
+</script>

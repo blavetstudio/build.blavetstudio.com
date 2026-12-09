@@ -1,0 +1,151 @@
+---
+import Base from '../layouts/Base.astro';
+import Demo from '../components/Demo.astro';
+import site from '../data/site.json';
+
+const { meta, contact, hero, steps, examples, benefits, pricing, faq, closing, footer } = site;
+const whatsappUrl = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(contact.whatsappText)}`;
+const year = new Date().getFullYear();
+---
+<Base title={meta.title} description={meta.description}>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="Blavet Build, inicio">blavet <span>build</span></a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#precio">Precio</a>
+        <a href="#preguntas">Preguntas</a>
+        <a class="btn" href={whatsappUrl}>Escríbenos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>{hero.title} <span class="h1-end">{hero.titleEnd}</span></h1>
+          <p class="hero-lead">{hero.lead}</p>
+          <div class="hero-actions">
+            <a class="btn" href={whatsappUrl}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /></svg>
+              {hero.cta}
+            </a>
+            <a class="link" href="#como-funciona">{hero.secondary}</a>
+          </div>
+        </div>
+        <Demo />
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="steps-title">{steps.title}</h2>
+        </div>
+        <ol class="steps">
+          {steps.items.map((s) => (
+            <li>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="section examples-band" aria-labelledby="examples-title">
+      <div class="wrap examples-grid">
+        <div class="section-head">
+          <h2 id="examples-title">{examples.title}</h2>
+          <p>{examples.lead}</p>
+          <div class="limits">
+            <h3>{examples.limitsTitle}</h3>
+            <p>{examples.limits}</p>
+          </div>
+        </div>
+        <ul class="bubbles" aria-label="Ejemplos de mensajes">
+          {examples.items.map((m) => <li>{m}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="benefits-title">{benefits.title}</h2>
+        </div>
+        <dl class="benefits">
+          {benefits.items.map((b) => (
+            <div>
+              <dt>{b.title}</dt>
+              <dd>{b.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="precio" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="pricing-title">{pricing.title}</h2>
+          <p>{pricing.lead}</p>
+        </div>
+        <div class="plans">
+          {pricing.plans.map((p, i) => (
+            <>
+              {i > 0 && <span class="plan-plus" aria-hidden="true">+</span>}
+              <article class:list={['plan', { 'plan--recurring': i > 0 }]}>
+                <h3 class="plan-name">{p.name}</h3>
+                <p class="plan-price">{p.price}</p>
+                <p class="plan-period">{p.period}</p>
+                <ul>
+                  {p.items.map((item) => <li>{item}</li>)}
+                </ul>
+              </article>
+            </>
+          ))}
+        </div>
+        <p class="pricing-note">{pricing.note}</p>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="faq-title">{faq.title}</h2>
+        </div>
+        <div class="faq">
+          {faq.items.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing" aria-labelledby="closing-title">
+      <div class="wrap">
+        <h2 id="closing-title">{closing.title}</h2>
+        <p>{closing.text}</p>
+        <div class="hero-actions">
+          <a class="btn btn--light" href={whatsappUrl}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /></svg>
+            {closing.cta}
+          </a>
+          <span>{closing.emailLabel} <a href={`mailto:${contact.email}`}>{contact.email}</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© {year} Blavet Build</span>
+      <a href={footer.studioUrl}>{footer.by}</a>
+    </div>
+  </footer>
+</Base>

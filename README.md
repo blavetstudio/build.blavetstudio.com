@@ -21,6 +21,7 @@ Regla del sistema: **el contenido vive en `src/data/`, el diseño en el resto**.
 ## Desarrollo
 
 ```bash
+nvm use          # Node 26 (ver .nvmrc)
 npm install
 npm run dev       # http://localhost:4321
 npm run build     # genera dist/
